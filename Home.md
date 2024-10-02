@@ -1,1 +1,1 @@
-Welcome to the IPSD wiki!
+Berisi catatan transaksi penjualan untuk perusahaan elektronik selama periode satu tahun, yang mencakup dari September 2023 hingga September 2024. Dataset ini termasuk informasi rinci tentang demografi pelanggan, jenis produk, dan perilaku pembelian
