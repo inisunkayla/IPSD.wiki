@@ -1,5 +1,3 @@
-# METADATA
-
 Data ini memiliki 20000 baris dan 16 kolom. Berikut penjelasan terkait kolom yang terdapat dalam data tersebut:
 1. Customer ID: Identifikasi unik untuk setiap pelanggan.
 
